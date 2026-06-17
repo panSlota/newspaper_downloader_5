@@ -1,27 +1,20 @@
 {
-  "publication": "METRO",
-  "edition": "ME-VARY",
-
   "startDate": "2009-12-17",
   "endDate": "today",
 
-  "outputDirectory": "E:\\Regionální periodika\\5+2",
+  "baseUrl": "https://e.metro.cz",
+  "publication": "METRO",
+  "edition": "ME-VARY",
 
-  "outputFilePattern": "5+2_{date}.pdf",
+  "outputDirectory": "E:\\Regionální periodika\\5+2",
+  "fileNamePattern": "5+2_{date}.pdf",
 
   "skipWeekends": true,
-
+  "delaySeconds": 3,
   "minimumImageSize": 10000,
-
-  "logFile": "_log.txt",
 
   "edgePaths": [
     "C:\\Program Files (x86)\\Microsoft\\Edge\\Application\\msedge.exe",
     "C:\\Program Files\\Microsoft\\Edge\\Application\\msedge.exe"
-  ],
-
-  "pdfOptions": {
-    "disableGpu": true,
-    "hideHeaderFooter": true
-  }
+  ]
 }
